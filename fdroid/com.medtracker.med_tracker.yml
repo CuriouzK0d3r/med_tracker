@@ -4,11 +4,11 @@ Categories:
 License: GPL-3.0-or-later
 AuthorName: CuriouzK0d3r
 AuthorEmail: curiouz_k0d3r@protonmail.com
-SourceCode: https://github.com/CuriouzK0d3r/med_tracker
-IssueTracker: https://github.com/CuriouzK0d3r/med_tracker/issues
+SourceCode: https://github.com/CuriouzK0d3r/myvytals
+IssueTracker: https://github.com/CuriouzK0d3r/myvytals/issues
 
 RepoType: git
-Repo: https://github.com/CuriouzK0d3r/med_tracker.git
+Repo: https://github.com/CuriouzK0d3r/myvytals.git
 
 Builds:
   - versionName: 1.0.0
