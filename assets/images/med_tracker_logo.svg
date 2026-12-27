@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="90" fill="#2E7D63" stroke="#1B5E20" stroke-width="4"/>
+  
+  <!-- Medical cross -->
+  <rect x="85" y="50" width="30" height="100" fill="white" rx="5"/>
+  <rect x="60" y="75" width="80" height="30" fill="white" rx="5"/>
+  
+  <!-- Heart rate line -->
+  <path d="M30 140 L50 140 L60 120 L70 160 L80 100 L90 180 L100 140 L170 140" 
+        stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Pills decoration -->
+  <ellipse cx="150" cy="60" rx="8" ry="15" fill="#FF5722" transform="rotate(45 150 60)"/>
+  <ellipse cx="50" cy="60" rx="8" ry="15" fill="#FF9800" transform="rotate(-30 50 60)"/>
+  
+  <!-- Text -->
+  <text x="100" y="185" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="bold">Med Tracker</text>
+</svg>

@@ -1,0 +1,1 @@
+Initial release of MyVytals: medication tracking with reminders, blood sugar, blood pressure, and weight tracking, charts, PDF export, English and Greek localization, and a fully offline private design.

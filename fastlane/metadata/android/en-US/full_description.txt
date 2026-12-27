@@ -1,0 +1,14 @@
+MyVytals is a private, offline health tracker for medications, blood sugar, blood pressure, and body weight.
+
+Everything stays on your device. There are no accounts, no ads, no analytics, and the app does not request internet access.
+
+Features:
+- Track medications with dosage, frequency, notes, and scheduled reminders
+- Log blood sugar readings with reading type and notes
+- Record blood pressure, heart rate, and measurement context
+- Track weight in kilograms, grams, pounds, or stone
+- Review trends and statistics on clear charts
+- Export your data as PDF reports to share or keep
+- Available in English and Greek with a light and dark theme
+
+MyVytals is free and open source software, licensed under the GNU General Public License v3.0 or later.

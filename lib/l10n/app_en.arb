@@ -1,0 +1,1115 @@
+{
+  "appTitle": "MyVytals",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "home": "Home",
+  "@home": {
+    "description": "Home tab label"
+  },
+  "medications": "Medications",
+  "@medications": {
+    "description": "Medications tab label"
+  },
+  "bloodSugar": "Blood Sugar",
+  "@bloodSugar": {
+    "description": "Blood Sugar tab label"
+  },
+  "bloodPressure": "Blood Pressure",
+  "@bloodPressure": {
+    "description": "Blood Pressure tab label"
+  },
+  "weight": "Weight",
+  "@weight": {
+    "description": "Weight tab label"
+  },
+  "charts": "Charts",
+  "@charts": {
+    "description": "Charts tab label"
+  },
+  "exportData": "Export Data",
+  "@exportData": {
+    "description": "Export data tooltip"
+  },
+  "goodMorning": "Good Morning!",
+  "@goodMorning": {
+    "description": "Morning greeting"
+  },
+  "goodAfternoon": "Good Afternoon!",
+  "@goodAfternoon": {
+    "description": "Afternoon greeting"
+  },
+  "january": "January",
+  "@january": {
+    "description": "January month"
+  },
+  "february": "February",
+  "@february": {
+    "description": "February month"
+  },
+  "march": "March",
+  "@march": {
+    "description": "March month"
+  },
+  "april": "April",
+  "@april": {
+    "description": "April month"
+  },
+  "may": "May",
+  "@may": {
+    "description": "May month"
+  },
+  "june": "June",
+  "@june": {
+    "description": "June month"
+  },
+  "july": "July",
+  "@july": {
+    "description": "July month"
+  },
+  "august": "August",
+  "@august": {
+    "description": "August month"
+  },
+  "september": "September",
+  "@september": {
+    "description": "September month"
+  },
+  "october": "October",
+  "@october": {
+    "description": "October month"
+  },
+  "november": "November",
+  "@november": {
+    "description": "November month"
+  },
+  "december": "December",
+  "@december": {
+    "description": "December month"
+  },
+  "monday": "Monday",
+  "@monday": {
+    "description": "Monday"
+  },
+  "tuesday": "Tuesday",
+  "@tuesday": {
+    "description": "Tuesday"
+  },
+  "wednesday": "Wednesday",
+  "@wednesday": {
+    "description": "Wednesday"
+  },
+  "thursday": "Thursday",
+  "@thursday": {
+    "description": "Thursday"
+  },
+  "friday": "Friday",
+  "@friday": {
+    "description": "Friday"
+  },
+  "saturday": "Saturday",
+  "@saturday": {
+    "description": "Saturday"
+  },
+  "sunday": "Sunday",
+  "@sunday": {
+    "description": "Sunday"
+  },
+  "goodEvening": "Good Evening!",
+  "@goodEvening": {
+    "description": "Evening greeting"
+  },
+  "avgGlucose7d": "Avg Glucose (7d)",
+  "@avgGlucose7d": {
+    "description": "Average glucose for 7 days"
+  },
+  "avgBP7d": "Avg BP (7d)",
+  "@avgBP7d": {
+    "description": "Average blood pressure for 7 days"
+  },
+  "avgWeight7d": "Avg Weight (7d) {unit}",
+  "@avgWeight7d": {
+    "description": "Average weight for 7 days with placeholder for unit",
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "recentBloodSugarReadings": "Recent Blood Sugar Readings",
+  "@recentBloodSugarReadings": {
+    "description": "Title for recent blood sugar readings section"
+  },
+  "noReadingsYet": "No readings yet. Add your first reading!",
+  "@noReadingsYet": {
+    "description": "Message when no readings are available"
+  },
+  "quickActions": "Quick Actions",
+  "@quickActions": {
+    "description": "Quick actions section title"
+  },
+  "logGlucose": "Log Glucose",
+  "@logGlucose": {
+    "description": "Button to log glucose reading"
+  },
+  "addMed": "Add Med",
+  "@addMed": {
+    "description": "Button to add medication"
+  },
+  "exportAllData": "Export All Data",
+  "@exportAllData": {
+    "description": "Button to export all data"
+  },
+  "noMedicationsYet": "No medications added yet",
+  "@noMedicationsYet": {
+    "description": "Message when no medications are added"
+  },
+  "tapToAddFirstMedication": "Tap the + button to add your first medication",
+  "@tapToAddFirstMedication": {
+    "description": "Instruction to add first medication"
+  },
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit menu option"
+  },
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete menu option"
+  },
+  "dosage": "Dosage",
+  "@dosage": {
+    "description": "Medication dosage label"
+  },
+  "frequency": "Frequency",
+  "@frequency": {
+    "description": "Medication frequency label"
+  },
+  "notes": "Notes",
+  "@notes": {
+    "description": "Notes label"
+  },
+  "addMedication": "Add Medication",
+  "@addMedication": {
+    "description": "Add medication dialog title"
+  },
+  "editMedication": "Edit Medication",
+  "@editMedication": {
+    "description": "Edit medication dialog title"
+  },
+  "medicationName": "Medication Name",
+  "@medicationName": {
+    "description": "Medication name field label"
+  },
+  "medicationNameHint": "e.g., Metformin",
+  "@medicationNameHint": {
+    "description": "Medication name field hint"
+  },
+  "dosageHint": "e.g., 500mg",
+  "@dosageHint": {
+    "description": "Dosage field hint"
+  },
+  "frequencyHint": "e.g., Twice daily",
+  "@frequencyHint": {
+    "description": "Frequency field hint"
+  },
+  "notesOptional": "Notes (optional)",
+  "@notesOptional": {
+    "description": "Optional notes field label"
+  },
+  "additionalNotes": "Additional notes",
+  "@additionalNotes": {
+    "description": "Additional notes field hint"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button"
+  },
+  "save": "Save",
+  "@save": {
+    "description": "Save button"
+  },
+  "confirmDelete": "Confirm Delete",
+  "@confirmDelete": {
+    "description": "Delete confirmation dialog title"
+  },
+  "deleteMedicationConfirm": "Are you sure you want to delete this medication?",
+  "@deleteMedicationConfirm": {
+    "description": "Delete medication confirmation message"
+  },
+  "noBloodSugarReadingsYet": "No blood sugar readings yet",
+  "@noBloodSugarReadingsYet": {
+    "description": "Message when no blood sugar readings"
+  },
+  "tapToAddFirstReading": "Tap the + button to add your first reading",
+  "@tapToAddFirstReading": {
+    "description": "Instruction to add first reading"
+  },
+  "sevenDaySummary": "7-Day Summary",
+  "@sevenDaySummary": {
+    "description": "7-day summary card title"
+  },
+  "average": "Average",
+  "@average": {
+    "description": "Average label"
+  },
+  "readings": "Readings",
+  "@readings": {
+    "description": "Readings count label"
+  },
+  "addReading": "Add Reading",
+  "@addReading": {
+    "description": "Add reading dialog title"
+  },
+  "editReading": "Edit Reading",
+  "@editReading": {
+    "description": "Edit reading dialog title"
+  },
+  "glucoseLevel": "Glucose Level",
+  "@glucoseLevel": {
+    "description": "Glucose level field label"
+  },
+  "readingType": "Reading Type",
+  "@readingType": {
+    "description": "Reading type field label"
+  },
+  "dateTime": "Date & Time",
+  "@dateTime": {
+    "description": "Date and time field label"
+  },
+  "fasting": "Fasting",
+  "@fasting": {
+    "description": "Fasting reading type"
+  },
+  "beforeMeal": "Before Meal",
+  "@beforeMeal": {
+    "description": "Before meal reading type"
+  },
+  "afterMeal": "After Meal",
+  "@afterMeal": {
+    "description": "After meal reading type"
+  },
+  "bedtime": "Bedtime",
+  "@bedtime": {
+    "description": "Bedtime reading type"
+  },
+  "random": "Random",
+  "@random": {
+    "description": "Random reading type"
+  },
+  "kilograms": "Kilograms",
+  "@kilograms": {
+    "description": "Kilograms weight unit"
+  },
+  "pounds": "Pounds",
+  "@pounds": {
+    "description": "Pounds weight unit"
+  },
+  "deleteMedicationTitle": "Delete Medication",
+  "@deleteMedicationTitle": {
+    "description": "Delete medication dialog title"
+  },
+  "deleteMedicationMessage": "Are you sure you want to delete \"{name}\"?",
+  "@deleteMedicationMessage": {
+    "description": "Delete medication confirmation message",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "medicationDeleted": "Medication deleted",
+  "@medicationDeleted": {
+    "description": "Message shown when medication is deleted"
+  },
+  "medicationAdded": "Medication added successfully",
+  "@medicationAdded": {
+    "description": "Message shown when medication is added"
+  },
+  "medicationUpdated": "Medication updated successfully",
+  "@medicationUpdated": {
+    "description": "Message shown when medication is updated"
+  },
+  "fillRequiredFields": "Please fill in all required fields",
+  "@fillRequiredFields": {
+    "description": "Error message for empty required fields"
+  },
+  "noBloodPressureReadingsYet": "No blood pressure readings yet",
+  "@noBloodPressureReadingsYet": {
+    "description": "Message when no blood pressure readings"
+  },
+  "noWeightReadingsYet": "No weight readings yet",
+  "@noWeightReadingsYet": {
+    "description": "Message when no weight readings"
+  },
+  "systolic": "Systolic",
+  "@systolic": {
+    "description": "Systolic blood pressure label"
+  },
+  "diastolic": "Diastolic",
+  "@diastolic": {
+    "description": "Diastolic blood pressure label"
+  },
+  "pulse": "Pulse",
+  "@pulse": {
+    "description": "Pulse/heart rate label"
+  },
+  "mmHg": "mmHg",
+  "@mmHg": {
+    "description": "Blood pressure unit"
+  },
+  "bpm": "bpm",
+  "@bpm": {
+    "description": "Beats per minute unit"
+  },
+  "weightValue": "Weight",
+  "@weightValue": {
+    "description": "Weight value label"
+  },
+  "unit": "Unit",
+  "@unit": {
+    "description": "Unit selection label"
+  },
+  "bodyFatPercentage": "Body Fat %",
+  "@bodyFatPercentage": {
+    "description": "Body fat percentage label"
+  },
+  "muscleMass": "Muscle Mass",
+  "@muscleMass": {
+    "description": "Muscle mass label"
+  },
+  "optional": "Optional",
+  "@optional": {
+    "description": "Optional field indicator"
+  },
+  "add": "Add",
+  "@add": {
+    "description": "Add button text"
+  },
+  "high": "High",
+  "@high": {
+    "description": "High reading indicator"
+  },
+  "normal": "Normal",
+  "@normal": {
+    "description": "Normal reading indicator"
+  },
+  "low": "Low",
+  "@low": {
+    "description": "Low reading indicator"
+  },
+  "target": "Target",
+  "@target": {
+    "description": "Target value label"
+  },
+  "range": "Range",
+  "@range": {
+    "description": "Range label"
+  },
+  "chartsAndAnalytics": "Charts & Analytics",
+  "@chartsAndAnalytics": {
+    "description": "Charts and analytics screen title"
+  },
+  "exportScreen": "Export Data",
+  "@exportScreen": {
+    "description": "Export screen title"
+  },
+  "allData": "All Data",
+  "@allData": {
+    "description": "All data export option"
+  },
+  "selectDataToExport": "Select the data you want to export",
+  "@selectDataToExport": {
+    "description": "Export screen description"
+  },
+  "export": "Export",
+  "@export": {
+    "description": "Export button text"
+  },
+  "downloading": "Downloading...",
+  "@downloading": {
+    "description": "Download in progress message"
+  },
+  "bloodSugarChart": "Blood Sugar Chart",
+  "@bloodSugarChart": {
+    "description": "Blood sugar chart title"
+  },
+  "bloodPressureChart": "Blood Pressure Chart",
+  "@bloodPressureChart": {
+    "description": "Blood pressure chart title"
+  },
+  "weightChart": "Weight Chart",
+  "@weightChart": {
+    "description": "Weight chart title"
+  },
+  "last7Days": "Last 7 Days",
+  "@last7Days": {
+    "description": "Last 7 days filter"
+  },
+  "last14Days": "Last 14 Days",
+  "@last14Days": {
+    "description": "Last 14 days filter"
+  },
+  "last30Days": "Last 30 Days",
+  "@last30Days": {
+    "description": "Last 30 days filter"
+  },
+  "noDataAvailable": "No data available for the selected period",
+  "@noDataAvailable": {
+    "description": "No data message for charts"
+  },
+  "sevenDaySummary": "7-Day Summary",
+  "@sevenDaySummary": {
+    "description": "Seven day summary title"
+  },
+  "average": "Average",
+  "@average": {
+    "description": "Average label"
+  },
+  "readings": "Readings",
+  "@readings": {
+    "description": "Readings label"
+  },
+  "highest": "Highest",
+  "@highest": {
+    "description": "Highest reading label"
+  },
+  "addBloodSugarReading": "Add Blood Sugar Reading",
+  "@addBloodSugarReading": {
+    "description": "Add blood sugar reading dialog title"
+  },
+  "editReading": "Edit Reading",
+  "@editReading": {
+    "description": "Edit reading dialog title"
+  },
+  "glucoseLevelLabel": "Glucose Level (mg/dL)",
+  "@glucoseLevelLabel": {
+    "description": "Glucose level input label"
+  },
+  "glucoseLevelHint": "e.g., 120",
+  "@glucoseLevelHint": {
+    "description": "Glucose level input hint"
+  },
+  "readingType": "Reading Type",
+  "@readingType": {
+    "description": "Reading type label"
+  },
+  "dateAndTime": "Date & Time: ",
+  "@dateAndTime": {
+    "description": "Date and time label"
+  },
+  "notesOptional": "Notes (optional)",
+  "@notesOptional": {
+    "description": "Notes input label"
+  },
+  "additionalNotes": "Additional notes",
+  "@additionalNotes": {
+    "description": "Notes input hint"
+  },
+  "pleaseEnterValidGlucose": "Please enter a valid glucose level",
+  "@pleaseEnterValidGlucose": {
+    "description": "Invalid glucose error message"
+  },
+  "readingAddedSuccessfully": "Reading added successfully",
+  "@readingAddedSuccessfully": {
+    "description": "Reading added success message"
+  },
+  "readingUpdatedSuccessfully": "Reading updated successfully",
+  "@readingUpdatedSuccessfully": {
+    "description": "Reading updated success message"
+  },
+  "deleteReading": "Delete Reading",
+  "@deleteReading": {
+    "description": "Delete reading dialog title"
+  },
+  "deleteReadingConfirmation": "Are you sure you want to delete this reading ({glucose} mg/dL)?",
+  "@deleteReadingConfirmation": {
+    "description": "Delete reading confirmation message",
+    "placeholders": {
+      "glucose": {
+        "type": "String"
+      }
+    }
+  },
+  "readingDeleted": "Reading deleted",
+  "@readingDeleted": {
+    "description": "Reading deleted message"
+  },
+  "noBloodPressureReadingsYet": "No blood pressure readings yet",
+  "@noBloodPressureReadingsYet": {
+    "description": "Message when no blood pressure readings"
+  },
+  "averageBP": "Average BP",
+  "@averageBP": {
+    "description": "Average blood pressure label"
+  },
+  "avgHeartRate": "Avg Heart Rate",
+  "@avgHeartRate": {
+    "description": "Average heart rate label"
+  },
+  "addBloodPressureReading": "Add Blood Pressure Reading",
+  "@addBloodPressureReading": {
+    "description": "Add blood pressure reading dialog title"
+  },
+  "systolicPressure": "Systolic Pressure (mmHg)",
+  "@systolicPressure": {
+    "description": "Systolic pressure input label"
+  },
+  "diastolicPressure": "Diastolic Pressure (mmHg)",
+  "@diastolicPressure": {
+    "description": "Diastolic pressure input label"
+  },
+  "heartRate": "Heart Rate (bpm)",
+  "@heartRate": {
+    "description": "Heart rate input label"
+  },
+  "heartRateOptional": "Heart Rate (bpm) - Optional",
+  "@heartRateOptional": {
+    "description": "Heart rate optional input label"
+  },
+  "pleaseEnterValidBP": "Please enter valid blood pressure values",
+  "@pleaseEnterValidBP": {
+    "description": "Invalid blood pressure error message"
+  },
+  "context": "Context",
+  "@context": {
+    "description": "Context label"
+  },
+  "resting": "Resting",
+  "@resting": {
+    "description": "Resting blood pressure context"
+  },
+  "afterExercise": "After Exercise",
+  "@afterExercise": {
+    "description": "After exercise blood pressure context"
+  },
+  "morning": "Morning",
+  "@morning": {
+    "description": "Morning blood pressure context"
+  },
+  "evening": "Evening",
+  "@evening": {
+    "description": "Evening blood pressure context"
+  },
+  "beforeMedication": "Before Medication",
+  "@beforeMedication": {
+    "description": "Before medication blood pressure context"
+  },
+  "afterMedication": "After Medication",
+  "@afterMedication": {
+    "description": "After medication blood pressure context"
+  },
+  "restingShort": "Rest",
+  "@restingShort": {
+    "description": "Short form for resting blood pressure context"
+  },
+  "afterExerciseShort": "Exercise",
+  "@afterExerciseShort": {
+    "description": "Short form for after exercise blood pressure context"
+  },
+  "morningShort": "AM",
+  "@morningShort": {
+    "description": "Short form for morning blood pressure context"
+  },
+  "eveningShort": "PM",
+  "@eveningShort": {
+    "description": "Short form for evening blood pressure context"
+  },
+  "beforeMedicationShort": "Pre-Med",
+  "@beforeMedicationShort": {
+    "description": "Short form for before medication blood pressure context"
+  },
+  "afterMedicationShort": "Post-Med",
+  "@afterMedicationShort": {
+    "description": "Short form for after medication blood pressure context"
+  },
+  "noWeightReadingsYet": "No weight readings yet",
+  "@noWeightReadingsYet": {
+    "description": "Message when no weight readings"
+  },
+  "weightChange": "Weight Change",
+  "@weightChange": {
+    "description": "Weight change label"
+  },
+  "addWeightReading": "Add Weight Reading",
+  "@addWeightReading": {
+    "description": "Add weight reading dialog title"
+  },
+  "pleaseEnterValidWeight": "Please enter a valid weight",
+  "@pleaseEnterValidWeight": {
+    "description": "Invalid weight error message"
+  },
+  "timePeriod": "Time Period",
+  "@timePeriod": {
+    "description": "Label for time period selection"
+  },
+  "bloodSugar": "Blood Sugar",
+  "@bloodSugar": {
+    "description": "Blood sugar tab label"
+  },
+  "bloodPressure": "Blood Pressure",
+  "@bloodPressure": {
+    "description": "Blood pressure tab label"
+  },
+  "weight": "Weight",
+  "@weight": {
+    "description": "Weight tab label"
+  },
+  "noDataForSelectedPeriod": "No data for selected period",
+  "@noDataForSelectedPeriod": {
+    "description": "Message when no data is available for the selected time period"
+  },
+  "glucoseTrend": "Glucose Trend",
+  "@glucoseTrend": {
+    "description": "Chart title for glucose trend"
+  },
+  "lowRange": "Low (<70)",
+  "@lowRange": {
+    "description": "Legend label for low glucose range"
+  },
+  "normalRange": "Normal (70-180)",
+  "@normalRange": {
+    "description": "Legend label for normal glucose range"
+  },
+  "highRange": "High (>180)",
+  "@highRange": {
+    "description": "Legend label for high glucose range"
+  },
+  "statisticsDays": "Statistics ({days} days)",
+  "@statisticsDays": {
+    "description": "Statistics card title with days parameter",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "average": "Average",
+  "@average": {
+    "description": "Statistics label for average value"
+  },
+  "highest": "Highest",
+  "@highest": {
+    "description": "Statistics label for highest value"
+  },
+  "lowest": "Lowest",
+  "@lowest": {
+    "description": "Statistics label for lowest value"
+  },
+  "lowReadings": "Low Readings",
+  "@lowReadings": {
+    "description": "Statistics label for low readings count"
+  },
+  "normalReadings": "Normal Readings",
+  "@normalReadings": {
+    "description": "Statistics label for normal readings count"
+  },
+  "highReadings": "High Readings",
+  "@highReadings": {
+    "description": "Statistics label for high readings count"
+  },
+  "readingTypesDistribution": "Reading Types Distribution",
+  "@readingTypesDistribution": {
+    "description": "Chart title for reading types distribution"
+  },
+  "bloodPressureTrend": "Blood Pressure Trend",
+  "@bloodPressureTrend": {
+    "description": "Chart title for blood pressure trend"
+  },
+  "systolic": "Systolic",
+  "@systolic": {
+    "description": "Legend label for systolic pressure"
+  },
+  "diastolic": "Diastolic",
+  "@diastolic": {
+    "description": "Legend label for diastolic pressure"
+  },
+  "bloodPressureStatistics": "Blood Pressure Statistics",
+  "@bloodPressureStatistics": {
+    "description": "Chart title for blood pressure statistics"
+  },
+  "avgSystolic": "Avg Systolic",
+  "@avgSystolic": {
+    "description": "Statistics label for average systolic pressure"
+  },
+  "avgDiastolic": "Avg Diastolic",
+  "@avgDiastolic": {
+    "description": "Statistics label for average diastolic pressure"
+  },
+  "normal": "Normal",
+  "@normal": {
+    "description": "Statistics label for normal readings"
+  },
+  "elevated": "Elevated",
+  "@elevated": {
+    "description": "Statistics label for elevated readings"
+  },
+  "high": "High",
+  "@high": {
+    "description": "Statistics label for high readings"
+  },
+  "bloodPressureCategories": "Blood Pressure Categories",
+  "@bloodPressureCategories": {
+    "description": "Chart title for blood pressure categories"
+  },
+  "bpCategoryNormal": "Normal",
+  "@bpCategoryNormal": {
+    "description": "Blood pressure category: Normal"
+  },
+  "bpCategoryElevated": "Elevated",
+  "@bpCategoryElevated": {
+    "description": "Blood pressure category: Elevated"
+  },
+  "bpCategoryStage1High": "Stage 1 High",
+  "@bpCategoryStage1High": {
+    "description": "Blood pressure category: Stage 1 High"
+  },
+  "bpCategoryStage2High": "Stage 2 High",
+  "@bpCategoryStage2High": {
+    "description": "Blood pressure category: Stage 2 High"
+  },
+  "bpCategoryCrisis": "Crisis",
+  "@bpCategoryCrisis": {
+    "description": "Blood pressure category: Crisis"
+  },
+  "weightTrend": "Weight Trend",
+  "@weightTrend": {
+    "description": "Chart title for weight trend"
+  },
+  "weightStatistics": "Weight Statistics",
+  "@weightStatistics": {
+    "description": "Chart title for weight statistics"
+  },
+  "minWeight": "Min Weight",
+  "@minWeight": {
+    "description": "Statistics label for minimum weight"
+  },
+  "maxWeight": "Max Weight",
+  "@maxWeight": {
+    "description": "Statistics label for maximum weight"
+  },
+  "change": "Change",
+  "@change": {
+    "description": "Statistics label for weight change"
+  },
+  "noBloodSugarData": "No blood sugar data",
+  "@noBloodSugarData": {
+    "description": "Message when no blood sugar data is available"
+  },
+  "addReadingsToSeeCharts": "Add readings to see charts",
+  "@addReadingsToSeeCharts": {
+    "description": "Instruction to add readings for charts"
+  },
+  "noBloodPressureData": "No blood pressure data",
+  "@noBloodPressureData": {
+    "description": "Message when no blood pressure data is available"
+  },
+  "noWeightData": "No weight data",
+  "@noWeightData": {
+    "description": "Message when no weight data is available"
+  },
+  "exportData": "Export Data",
+  "@exportData": {
+    "description": "Export screen title"
+  },
+  "exportYourHealthData": "Export Your Health Data",
+  "@exportYourHealthData": {
+    "description": "Header title in export screen"
+  },
+  "exportDescription": "Export your health data as PDF files.",
+  "@exportDescription": {
+    "description": "Description of export functionality"
+  },
+  "pdfFileInfo": "PDF files can be opened in any PDF viewer or shared easily.",
+  "@pdfFileInfo": {
+    "description": "Information about PDF file compatibility"
+  },
+  "allData": "All Data",
+  "@allData": {
+    "description": "Export option for all data"
+  },
+  "allDataDescription": "Export all your health data in one go",
+  "@allDataDescription": {
+    "description": "Description for all data export option"
+  },
+  "medications": "Medications",
+  "@medications": {
+    "description": "Export option for medications"
+  },
+  "medicationsDescription": "Your medication list with dosages and notes",
+  "@medicationsDescription": {
+    "description": "Description for medications export option"
+  },
+  "bloodSugarReadings": "Blood Sugar Readings",
+  "@bloodSugarReadings": {
+    "description": "Export option for blood sugar readings"
+  },
+  "bloodSugarReadingsDescription": "All glucose measurements with timestamps",
+  "@bloodSugarReadingsDescription": {
+    "description": "Description for blood sugar readings export option"
+  },
+  "medicationDoses": "Medication Doses",
+  "@medicationDoses": {
+    "description": "Export option for medication doses"
+  },
+  "medicationDosesDescription": "Scheduled and taken medication doses",
+  "@medicationDosesDescription": {
+    "description": "Description for medication doses export option"
+  },
+  "bloodPressureReadings": "Blood Pressure Readings",
+  "@bloodPressureReadings": {
+    "description": "Export option for blood pressure readings"
+  },
+  "bloodPressureReadingsDescription": "Systolic/diastolic readings with context",
+  "@bloodPressureReadingsDescription": {
+    "description": "Description for blood pressure readings export option"
+  },
+  "weightReadings": "Weight Readings",
+  "@weightReadings": {
+    "description": "Export option for weight readings"
+  },
+  "weightReadingsDescription": "Weight measurements with body composition",
+  "@weightReadingsDescription": {
+    "description": "Description for weight readings export option"
+  },
+  "noData": "No Data",
+  "@noData": {
+    "description": "Dialog title when no data is found"
+  },
+  "noDataFoundToExport": "No data found to export. Start tracking your health data first!",
+  "@noDataFoundToExport": {
+    "description": "Message when no data is available for export"
+  },
+  "noDataTypeFoundToExport": "No {dataType} data found to export.",
+  "@noDataTypeFoundToExport": {
+    "description": "Message when no specific data type is available for export",
+    "placeholders": {
+      "dataType": {
+        "type": "String"
+      }
+    }
+  },
+  "dataExportedSuccessfully": "Data exported successfully!",
+  "@dataExportedSuccessfully": {
+    "description": "Success message for single file export"
+  },
+  "filesExportedSuccessfully": "{count} files exported successfully!",
+  "@filesExportedSuccessfully": {
+    "description": "Success message for multiple files export",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorExportingData": "Error exporting data: {error}",
+  "@errorExportingData": {
+    "description": "Error message when export fails",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "readingTypeFasting": "Fasting",
+  "@readingTypeFasting": {
+    "description": "Reading type: Fasting"
+  },
+  "readingTypeBeforeMeal": "Before Meal",
+  "@readingTypeBeforeMeal": {
+    "description": "Reading type: Before Meal"
+  },
+  "readingTypeAfterMeal": "After Meal",
+  "@readingTypeAfterMeal": {
+    "description": "Reading type: After Meal"
+  },
+  "readingTypeBedtime": "Bedtime",
+  "@readingTypeBedtime": {
+    "description": "Reading type: Bedtime"
+  },
+  "readingTypeRandom": "Random",
+  "@readingTypeRandom": {
+    "description": "Reading type: Random"
+  },
+  "medicationsReport": "Medications Report",
+  "@medicationsReport": {
+    "description": "Title for medications PDF report"
+  },
+  "bloodSugarReadingsReport": "Blood Sugar Readings Report",
+  "@bloodSugarReadingsReport": {
+    "description": "Title for blood sugar readings PDF report"
+  },
+  "medicationDosesReport": "Medication Doses Report",
+  "@medicationDosesReport": {
+    "description": "Title for medication doses PDF report"
+  },
+  "bloodPressureReadingsReport": "Blood Pressure Readings Report",
+  "@bloodPressureReadingsReport": {
+    "description": "Title for blood pressure readings PDF report"
+  },
+  "weightReadingsReport": "Weight Readings Report",
+  "@weightReadingsReport": {
+    "description": "Title for weight readings PDF report"
+  },
+  "id": "ID",
+  "@id": {
+    "description": "ID column header in reports"
+  },
+  "name": "Name",
+  "@name": {
+    "description": "Name column header"
+  },
+  "createdDate": "Created Date",
+  "@createdDate": {
+    "description": "Created date column header"
+  },
+  "isActive": "Is Active",
+  "@isActive": {
+    "description": "Is active column header"
+  },
+  "yes": "Yes",
+  "@yes": {
+    "description": "Yes text"
+  },
+  "no": "No",
+  "@no": {
+    "description": "No text"
+  },
+  "glucoseMgDl": "Glucose (mg/dL)",
+  "@glucoseMgDl": {
+    "description": "Glucose column header with unit"
+  },
+  "date": "Date",
+  "@date": {
+    "description": "Date column header"
+  },
+  "time": "Time",
+  "@time": {
+    "description": "Time column header"
+  },
+  "type": "Type",
+  "@type": {
+    "description": "Type column header"
+  },
+  "scheduledDate": "Scheduled Date",
+  "@scheduledDate": {
+    "description": "Scheduled date column header"
+  },
+  "scheduledTime": "Scheduled Time",
+  "@scheduledTime": {
+    "description": "Scheduled time column header"
+  },
+  "takenDate": "Taken Date",
+  "@takenDate": {
+    "description": "Taken date column header"
+  },
+  "takenTime": "Taken Time",
+  "@takenTime": {
+    "description": "Taken time column header"
+  },
+  "isTaken": "Is Taken",
+  "@isTaken": {
+    "description": "Is taken column header"
+  },
+  "unknownMedication": "Unknown Medication",
+  "@unknownMedication": {
+    "description": "Text for unknown medication in reports"
+  },
+  "systolicMmHg": "Systolic (mmHg)",
+  "@systolicMmHg": {
+    "description": "Systolic pressure column header with unit"
+  },
+  "diastolicMmHg": "Diastolic (mmHg)",
+  "@diastolicMmHg": {
+    "description": "Diastolic pressure column header with unit"
+  },
+  "heartRateBpm": "Heart Rate (BPM)",
+  "@heartRateBpm": {
+    "description": "Heart rate column header with unit"
+  },
+  "category": "Category",
+  "@category": {
+    "description": "Category column header"
+  },
+  "noDataToExport": "No data to export",
+  "@noDataToExport": {
+    "description": "Error message when no data is available for export"
+  },
+  "medTrackerDataExport": "MyVytals Data Export",
+  "@medTrackerDataExport": {
+    "description": "Title for data export sharing"
+  },
+
+  "reminders": "Reminders",
+  "addReminderTime": "Add time",
+  "noReminderTimes": "No reminder times set",
+  "notificationsDisabled": "Notifications are disabled. Enable them in system settings to receive reminders.",
+  "todaysSchedule": "Today's schedule",
+  "noDosesScheduled": "No medication doses scheduled for today.",
+  "taken": "Taken",
+  "pending": "Pending",
+  "markAsTaken": "Mark as taken",
+  "undo": "Undo",
+  "doseMarkedTaken": "Dose marked as taken",
+  "doseMarkedNotTaken": "Dose marked as not taken",
+  "addAtLeastOneReminderTime": "Add at least one reminder time or turn reminders off.",
+  "deleteReadingConfirmationGeneric": "Are you sure you want to delete this reading ({reading})?",
+  "@deleteReadingConfirmationGeneric": {
+    "description": "Delete confirmation including the reading value",
+    "placeholders": {
+      "reading": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationChannelName": "Medication reminders",
+  "notificationChannelDescription": "Daily reminders to take scheduled medications",
+  "notificationReminderTitle": "Time for your medication",
+  "notificationReminderBody": "Take {medication} ({dosage})",
+  "@notificationReminderBody": {
+    "description": "Body of a medication reminder notification",
+    "placeholders": {
+      "medication": {
+        "type": "String"
+      },
+      "dosage": {
+        "type": "String"
+      }
+    }
+  },
+  "overview": "Overview",
+  "overviewSubtitle": "Your health at a glance",
+  "health": "Health",
+  "@health": {"description": "health"},
+  "medsShort": "Meds",
+  "@medsShort": {"description": "medsShort"},
+  "exportShort": "Export",
+  "@exportShort": {"description": "exportShort"},
+  "sugarShort": "Sugar",
+  "@sugarShort": {"description": "sugarShort"},
+  "pressureShort": "Pressure",
+  "@pressureShort": {"description": "pressureShort"},
+  "daysShort": "{count}d",
+  "@daysShort": {"description": "daysShort", "placeholders": {"count": {"type": "int"}}},
+  "ok": "OK",
+  "@ok": {"description": "ok"},
+  "fieldRequired": "Required",
+  "@fieldRequired": {"description": "fieldRequired"},
+  "invalidNumber": "Enter a valid number",
+  "@invalidNumber": {"description": "invalidNumber"},
+  "systolicHint": "e.g., 120",
+  "@systolicHint": {"description": "systolicHint"},
+  "diastolicHint": "e.g., 80",
+  "@diastolicHint": {"description": "diastolicHint"},
+  "heartRateHint": "e.g., 72",
+  "@heartRateHint": {"description": "heartRateHint"},
+  "weightHint": "e.g., 70.5",
+  "@weightHint": {"description": "weightHint"},
+  "bodyFatHint": "e.g., 15.5",
+  "@bodyFatHint": {"description": "bodyFatHint"},
+  "muscleMassHint": "e.g., 45.2",
+  "@muscleMassHint": {"description": "muscleMassHint"},
+  "bodyFatValue": "{value}% BF",
+  "@bodyFatValue": {"description": "bodyFatValue", "placeholders": {"value": {"type": "String"}}},
+  "muscleMassValue": "{value} muscle",
+  "@muscleMassValue": {"description": "muscleMassValue", "placeholders": {"value": {"type": "String"}}}
+}

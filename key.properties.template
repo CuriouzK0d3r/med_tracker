@@ -1,0 +1,15 @@
+# Copy this file to `android/key.properties` and fill in the values, or run:
+#   scripts/create_key_properties.sh
+# Do NOT commit the real `key.properties` or the keystore to version control.
+
+# Keystore path, relative to the `android/` directory (absolute paths also work).
+storeFile=app/upload-keystore.jks
+
+# Keystore (store) password
+storePassword=your_store_password_here
+
+# Key alias
+keyAlias=upload
+
+# Key password (often the same as the store password)
+keyPassword=your_key_password_here
