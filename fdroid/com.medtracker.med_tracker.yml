@@ -1,0 +1,40 @@
+Categories:
+  - Health Manager
+  - Medication
+License: GPL-3.0-or-later
+AuthorName: CuriouzK0d3r
+AuthorEmail: curiouz_k0d3r@protonmail.com
+SourceCode: https://github.com/CuriouzK0d3r/med_tracker
+IssueTracker: https://github.com/CuriouzK0d3r/med_tracker/issues
+
+RepoType: git
+Repo: https://github.com/CuriouzK0d3r/med_tracker.git
+
+Builds:
+  - versionName: 1.0.0
+    versionCode: 1
+    commit: 74a8179cf1244e5545039cc4f840849bf0237ad3
+    srclibs:
+      - flutter@3.50.2
+    rm:
+      - ios
+      - linux
+      - macos
+      - web
+      - windows
+    output: build/app/outputs/flutter-apk/app-release.apk
+    prebuild:
+      - export PUB_CACHE=$(pwd)/.pub-cache
+      - $$flutter$$/bin/flutter config --no-analytics
+      - $$flutter$$/bin/flutter pub get --enforce-lockfile
+    scandelete:
+      - .pub-cache
+    build:
+      - export PUB_CACHE=$(pwd)/.pub-cache
+      - $$flutter$$/bin/flutter build apk --release
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+UpdateCheckData: pubspec.yaml|version:\s.+\+(\d+)|.|version:\s(.+)\+
+CurrentVersion: 1.0.0
+CurrentVersionCode: 1
